@@ -1,0 +1,7 @@
+node_modules/
+_site/
+.claude/
+.DS_Store
+__pycache__/
+scripts/e2e/shots/
+scripts/e2e/fixtures/

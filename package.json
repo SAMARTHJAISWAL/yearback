@@ -1,0 +1,12 @@
+{
+  "name": "yearback",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Your year in WhatsApp, Spotify, Netflix, YouTube and Instagram, as shareable cards. Computed on your device; nothing is uploaded.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/build.mjs"
+  }
+}
